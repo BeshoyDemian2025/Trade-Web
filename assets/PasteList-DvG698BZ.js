@@ -1,0 +1,1 @@
+import{a5 as e}from"./index-BQXKkr2w.js";import{A as o,a as s}from"./AddProducts-eLXMQhZV.js";import"./MoneyField-BvoF1r7R.js";function d(t){return e.jsx(o,{...t,mode:s(t.mode,"paste")})}export{d as default};

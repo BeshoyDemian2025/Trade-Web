@@ -1,0 +1,1 @@
+const n={tile:12,step:25,done:[30,40,30],error:120};let e=!0;const a=t=>{e=t};function r(t){if(e)try{typeof navigator<"u"&&typeof navigator.vibrate=="function"&&navigator.vibrate(n[t])}catch{}}export{r as b,a as s};

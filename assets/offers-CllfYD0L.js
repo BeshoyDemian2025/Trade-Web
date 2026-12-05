@@ -1,0 +1,1 @@
+import{a5 as s}from"./index-BQXKkr2w.js";import{O as i}from"./Hub-DoHD5E9C.js";import"./insights-DDdxuH7Z.js";function o({sub:r}){return s.jsx(i,{initial:r==="insights"?"ideas":"offers"})}export{o as default};

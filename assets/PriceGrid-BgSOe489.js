@@ -1,0 +1,1 @@
+import{a5 as e}from"./index-BQXKkr2w.js";import{A as o,a as t}from"./AddProducts-eLXMQhZV.js";import"./MoneyField-BvoF1r7R.js";function i(r){return e.jsx(o,{...r,mode:t(r.mode,"prices")})}export{i as default};
